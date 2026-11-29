@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					spacing: {
+						13: '3.25rem',
+					},
+					fontFamily: {
+						inter: ['Inter'],
+					},
+				}
+			}
+		}
+	</script>
+	<style>
+		/* {
+			border: 1px solid orangered;
+		}
+			*/
+	</style> 
+</head>
+<body>
+	<h1 class="text-4xl font-bold mt-16 text-center mb-12">Mari belajar <br> <span class="bg-linear-to-r from-blue-700 to-teal-400 bg-clip-text text-transparent">TailwindCSS</span></h1>
+	<section class="mb-10 bg-linear-to-tr from-blue-100
+	via-green-200 to-yellow-400
+	">
+		<h2 class="text-center font-bold text-2xl">spacing</h2>
+		<div class="m-13 border-2-red-300 border">margin</div>
+		<div class="p-13 border-2 border-red-300">padding</div>
+	</section>
+
+	<section class="bg-yellow-200 mb-12">
+		<h2 class="text-center font-bold text-2xl">Sizing</h2>
+		<div class="w-32 h-24 border ">kotak 1</div>
+	</section>
+
+	<section class="mb-20 max-w-3xl mx-auto font-inter">
+		<h2 class="mb-2 font-bold text-2xl">Belajar mengenai typography TailwindCss</h2>
+		<div class="mb-4 text-gray-500">By ryuki 29 november</div>
+		<p class="mb-4">Lorem ipsum dolor sit, amet consectetur adipisicing <a href="#" class="underline text-blue-400 font-semibold hover:text-blue-700">elit</a>. A autem quo tempora vitae velit suscipit, accusantium quas fugiat voluptatem consectetur ex fuga odit sit? Earum error, eligendi nisi inventore quae vero ea alias at fugit, architecto libero numquam incidunt, excepturi aperiam dolor enim nobis. Amet excepturi a minima sunt est.</p>
+		<blockquote class="mb-4 italic font-thin text-xl">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit unde quae vitae. Illum omnis, atque distinctio minus totam beatae iste necessitatibus nam ipsum quam voluptas nihil doloremque dolorum deserunt est porro ullam" .</blockquote>
+		<p class="mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit molestiae fugit soluta. Voluptates sit sunt rerum tenetur mollitia ad molestias fugiat, id sapiente inventore deleniti magnam doloremque aperiam nobis eos hic quibusdam. Omnis commodi possimus modi ut, labore voluptate dolorum odio dolores. Ipsum dolorum error veritatis, natus tempore fuga quam.</p>
+	</section>
+</body>
+</html>
