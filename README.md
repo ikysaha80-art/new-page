@@ -46,6 +46,7 @@ Di dalamnya ada latihan-latihan kecil yang dikelompokkan per bahasa dan per topi
 | **HTML5** | Membangun struktur halaman web |
 | **CSS** | Memperindah halaman web |
 | **JavaScript** | Menambahkan logika dan interaksi |
+| **TailwindCss** | framework css | 
 | **Git & GitHub** | Version control dan penyimpanan kode |
 | **Visual Studio Code** | Editor kode yang digunakan |
 
