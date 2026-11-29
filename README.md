@@ -60,7 +60,7 @@ new-page/
 ├── belajar-framework/
 │   └── TailwindCSS/
 │       ├── basic1/
-│       └── test.txt
+│       └── readme.md
 ├── language/
 │   ├── HTML/
 │   │   ├── dasar/
