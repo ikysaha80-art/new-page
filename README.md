@@ -80,6 +80,8 @@ new-page/
 - **`language/`** adalah folder utama yang menampung semua bahasa pemrograman yang sedang dipelajari.
 - **`language/HTML/`** berisi latihan seputar HTML.
 - **`language/JavaScript/`** berisi latihan JavaScript.
+- **`belajar-framework/`** folder utama untuk menampung pembelajaran framework
+- **`belajar-framework/TailwindCSS`** berisi latihan seputar tailwind
 - **`LICENSE`** berisi ketentuan penggunaan repositori ini.
 - **`README.md`** adalah halaman yang sedang kamu baca.
 
