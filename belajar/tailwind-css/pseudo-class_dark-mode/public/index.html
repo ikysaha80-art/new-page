@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Document</title>
   <link rel="stylesheet" href="style.css" />
+  <script>
+   // Dijalankan sebelum halaman tampil, supaya tidak ada kedipan light mode
+   if (
+    localStorage.theme === "dark" ||
+    (!("theme" in localStorage) &&
+     window.matchMedia("(prefers-color-scheme: dark)").matches)
+   ) {
+    document.documentElement.classList.add("dark");
+   } else {
+    document.documentElement.classList.remove("dark");
+   }
+  </script>
  </head>
  <body class="dark:bg-slate-800 dark:text-slate-50">
   <div class="flex justify-center">
@@ -19,7 +31,6 @@
    </label>
    <span class="text-sm text-slate-500 ml-2">Dark</span>
   </div>
-  <!-- gatau jir yang di atas -->
   <button
    class="my-10 bg-sky-500 px-5 py-2 rounded-full text-white font-semibold block mx-auto hover:bg-sky-600 active:bg-sky-700 focus:ring focus:ring-sky-300 dark:bg-slate-300 dark:text-slate-900 dark:hover:bg-slate-100"
   >
@@ -27,15 +38,15 @@
   </button>
 
   <div
-   class="max-w-lg my-10 border border-slate-200 rounded-xl mx-auto p-5 shadow-md hover:bg-sky-500 group dark:hover:bg-slate-300"
+   class="max-w-lg my-10 border border-slate-200 rounded-xl mx-auto p-5 shadow-md hover:bg-sky-500 group dark:hover:bg-slate-300 dark:shadow-md dark:shadow-slate-500"
   >
    <h5
-    class="font-bold text-slate-700 text-lg mb-3 group-hover:text-slate-100 selection:bg-amber-100 selection:text-slate-700 dark:group-hover:text-slate-800"
+    class="font-bold text-slate-700 text-lg mb-3 group-hover:text-slate-100 selection:bg-amber-100 selection:text-slate-700 dark:group-hover:text-slate-800 dark:text-slate-300"
    >
     My card
    </h5>
    <p
-    class="text-lg text-slate-600 group-hover:text-slate-50 selection:bg-amber-100 selection:text-slate-600 first-line:text-2xl first-line:font-serif first-letter:text-8xl first-line:uppercase first-line:tracking-widest first-letter:float-left first-letter:ml-3 dark:group-hover:text-slate-800"
+    class="text-lg text-slate-600 group-hover:text-slate-50 selection:bg-amber-100 selection:text-slate-600 first-line:text-2xl first-line:font-serif first-letter:text-8xl first-line:uppercase first-line:tracking-widest first-letter:float-left first-letter:ml-3 dark:group-hover:text-slate-800 dark:text-slate-300"
    >
     Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore sed,
     explicabo commodi labore fuga accusamus animi, perferendis aut ab magni
@@ -45,12 +56,12 @@
   </div>
 
   <div
-   class="max-w-lg border border-slate-200 rounded-xl mx-auto shadow-md p-5"
+   class="max-w-lg border border-slate-200 rounded-xl mx-auto shadow-md p-5 dark:shadow-md dark:shadow-slate-500"
   >
    <form action="">
     <label for="email">
      <span
-      class="font-semibold mb-1 text-slate-700 after:content-[*] after:text-orange-300 after:ml-0.5"
+      class="font-semibold mb-1 text-slate-700 after:content-[*] after:text-orange-300 after:ml-0.5 dark:text-slate-200"
       >Email</span
      >
      <input
@@ -67,5 +78,22 @@
   </div>
 
   <div class="mt-96"></div>
+  <script>
+   const checkbox = document.querySelector("#toggle");
+   const html = document.documentElement;
+
+   // Samakan posisi checkbox dengan kondisi halaman saat ini
+   checkbox.checked = html.classList.contains("dark");
+
+   checkbox.addEventListener("click", function () {
+    if (checkbox.checked) {
+     html.classList.add("dark");
+     localStorage.theme = "dark";
+    } else {
+     html.classList.remove("dark");
+     localStorage.theme = "light";
+    }
+   });
+  </script>
  </body>
 </html>
