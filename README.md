@@ -74,11 +74,6 @@ new-page/
 │   └── JavaScript/
 │       ├── 1.if conditions/
 │       └── 2.loops/
-├── tailwind-css/
-│   └── pseudo-class_dark-mode/
-│       ├── public/
-│       ├── package-lock.json
-│       └── package.json
 └── README.md
 ```
 <!-- TREE:END -->
