@@ -57,11 +57,6 @@ Repositori ini disusun berdasarkan **bahasa → kategori → topik**, sehingga m
 <!-- TREE:START -->
 ```
 new-page/
-├── belajar-framework/
-│   └── TailwindCSS/
-│       ├── basic-2/
-│       ├── basic1/
-│       └── readme.md
 ├── FYI/
 │   └── readme.md
 ├── language/
