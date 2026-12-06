@@ -1,0 +1,40 @@
+name: Update README tree
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["README.md"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-tree
+  cancel-in-progress: true
+
+jobs:
+  tree:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: scripts/readme_tree
+
+      - name: Generate tree
+        run: cargo run --release --manifest-path scripts/readme_tree/Cargo.toml
+
+      - name: Commit jika ada perubahan
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "docs: update struktur proyek di README"
+            git pull --rebase origin main
+            git push
+          fi
