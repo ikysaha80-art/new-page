@@ -58,10 +58,11 @@ Repositori ini disusun berdasarkan **bahasa → kategori → topik**, sehingga m
 new-page/
 ├── belajar/
 │   └── tailwind-css/
-│       ├── basic-1/
-│       ├── basic-2/
-│       ├── pseudo-class_dark-mode/
-│       ├── transform-transition-animation/
+│       ├── 1.basic-1/
+│       ├── 2.basic-2/
+│       ├── 3.pseudo-class_dark-mode/
+│       ├── 4.transform-transition-animation/
+│       ├── 5.layouting/
 │       └── roadmap-belajar-tailwindcss.md
 ├── FYI/
 │   └── readme.md
