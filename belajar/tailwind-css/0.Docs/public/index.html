@@ -7,9 +7,10 @@
 	<link rel="stylesheet" href="style.css">
 </head>
 <body>
+	<p class="text-center mt-10 text-2xl font-semibold">Konsep Dasar</p>
 	<!-- leading dan tracking -->
 	 <div class="container mt-8">
-	 <p class="font-semibold text-lg">1. leading dan tracking</p>
+	 <p class="font-semibold text-lg">leading dan tracking</p>
 	 <p class="text-lg mt-2">leading mengatur jarak antarbaris (line-height), sedangkan tracking mengatur jarak antarhuruf (letter-spacing).leading mengatur jarak antarbaris (line-height), sedangkan tracking mengatur jarak antarhuruf (letter-spacing).</p>
 	 <p class="-mb-3 mt-3">contoh: tracking-wider leading-7</p>
 	 </div>
@@ -17,7 +18,7 @@
 	
 	<!-- grid dan gap -->
 	 <div class="container mt-10">
-		<p class="font-semibold text-lg">2. grid dan gap</p>
+		<p class="font-semibold text-lg">grid dan gap</p>
 		<p class="text-lg mt-2">grid menyusun elemen dalam kolom dan baris, sedangkan gap mengatur jarak antar-item.</p>
 		<p class="-mb-3 mt-3">contoh: grid grid-cols-3 gap-5</p>
 	 </div>
@@ -32,7 +33,7 @@
 
 	 <!-- width dan height -->
 	  <div class="container mt-10">
-		<p class="font-semibold text-lg">3. width dan height</p>
+		<p class="font-semibold text-lg">width dan height</p>
 		<p class="text-lg mt-2">width adalah lebar dan height adalah tinggi</p>
 		<p class="-mb-3 mt-3">contoh: w-24 h-24</p>
 		<div class="container border border-mist-600 shadow-lg grid grid-cols-3 gird-rows-3 mt-5">
@@ -51,16 +52,36 @@
 	  <div class="container mt-10">
 		<p class="text-lg font-semibold">max-w-* dan min-h-*</p>
 		<p class="text-lg mt-2">pembatas lebar dan tinggi</p>
-		<p class="-mb-2 mt-2">contoh: max-w-* dan min-h-*</p>
+		<p class="-mb-2 mt-2 font-thin">contoh: max-w-* dan min-h-*</p>
 	  </div>
-	  <div class="container border mt-5 p-5">
+	  <div class="container border mt-5 p-5 shadow-lg">
 		<p class="text-center font-thin">max-w-50  ></p>
-		<div class="max-w-50 min-h-50 border mx-auto">
+		<div class="max-w-50 min-h-50 border mx-auto -mt-1">
 			<p class="rotate-90 flex absolute origin-left left-183 font-thin">min-h-50  ></p>
 		</div>
 	  </div>
 
+	  <div class="container mt-10">
+		<p class="font-semibold text-lg"> border, rounded-*, ring-* dan shadow-*</p>
+		<p class="text-lg mt-3 font-thin">contoh border, rounded-lg, ring-1 dan shadow-lg</p>
+	  </div>
+	  <div class="container grid grid-cols-2 grid-rows-2 border p-5 gap-5 shadow-lg">
+		<div class="w-30 h-30 border p-3 mx-auto">
+			<p>ini contoh border</p>
+		</div>
+		<div class="w-30 h-30 border rounded-lg p-1 mx-auto">
+			<p class="-mt-1">ujung tumpul dari border ialah yang di sebbut rounded</p>
+		</div>
+		<div class="w-30 h-30 ring-1 ring-slate-800 mx-auto p-1">
+			<p>ini contoh ring, sekilas mirip border</p>
+		</div>
+		<div class="w-30 h-30 shadow-lg shadow-mist-600 mx-auto p-1">ini adalah contoh shadow</div>
+	  </div>
 
+	  <div class="absolute right-10 mt-20 text-xl">.1</div>
+	  <hr class="mt-32">
+
+	  <p class="text-center text-2xl font-semibold mt-10">Layout</p>
 
 	  <div class="mb-96"></div>
 </body>
