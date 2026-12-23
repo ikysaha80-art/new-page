@@ -1,1 +1,187 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+ </head>
+ <body>
+  <p class="text-center mt-10 text-2xl font-semibold">Konsep Dasar</p>
+  <!-- leading dan tracking -->
+  <div class="container mt-8">
+   <p class="font-semibold text-lg">leading dan tracking</p>
+   <p class="text-lg mt-2">
+    leading mengatur jarak antarbaris (line-height), sedangkan tracking mengatur
+    jarak antarhuruf (letter-spacing).leading mengatur jarak antarbaris
+    (line-height), sedangkan tracking mengatur jarak antarhuruf
+    (letter-spacing).
+   </p>
+   <p class="-mb-3 mt-3">contoh: tracking-wider leading-7</p>
+  </div>
+  <div class="container border border-mist-600 shadow-lg rounded mt-3 p-2">
+   <p class="first-line:tracking-wider leading-7">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt hic
+    dolores nostrum, fuga culpa repellat incidunt voluptas harum earum delectus
+    quibusdam eaque nam cumque ipsam illum distinctio ad laudantium! Quo
+    eligendi laborum placeat vel, praesentium, ea dolorem atque et reprehenderit
+    consectetur quidem consequuntur excepturi repudiandae natus. Numquam
+    molestiae obcaecati accusamus?
+   </p>
+  </div>
 
+  <!-- grid dan gap -->
+  <div class="container mt-10">
+   <p class="font-semibold text-lg">grid dan gap</p>
+   <p class="text-lg mt-2">
+    grid menyusun elemen dalam kolom dan baris, sedangkan gap mengatur jarak
+    antar-item.
+   </p>
+   <p class="-mb-3 mt-3">contoh: grid grid-cols-3 gap-5</p>
+  </div>
+  <div
+   class="container mt-3 border border-mist-600 shadow-lg grid grid-cols-3 gap-5 p-3"
+  >
+   <div>
+    1. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, facere
+    voluptas. Excepturi, pariatur labore magni assumenda veniam, aliquid maxime
+    eveniet error illo ullam quam impedit voluptate vel? Quos, magnam quidem.
+   </div>
+   <div>
+    2. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique
+    corporis fugiat cupiditate, autem voluptatem corrupti deserunt, iste
+    voluptate quisquam aliquid qui voluptatibus, laudantium ut quasi suscipit
+    esse nostrum consectetur fugit!
+   </div>
+   <div>
+    3. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quo
+    autem, consequuntur aliquam alias iure labore. Quidem quos asperiores cumque
+    nulla. Itaque laborum possimus quam quidem aliquid nisi atque eligendi!
+   </div>
+   <div>
+    4. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti,
+    consequatur! Suscipit itaque deserunt, amet, excepturi voluptates quo
+    similique accusantium libero autem eum animi consectetur ducimus provident,
+    earum quas omnis quidem?
+   </div>
+   <div>
+    5. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur ut error
+    repudiandae eveniet voluptates, reiciendis esse! A aut expedita est quaerat
+    amet repellendus molestiae deleniti beatae, voluptas asperiores sequi ullam!
+   </div>
+   <div>
+    6. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam hic
+    recusandae culpa, itaque doloremque cumque laudantium, ullam quae, expedita
+    porro iste atque aperiam voluptatibus. Fugit unde deserunt voluptatum
+    consequuntur pariatur.
+   </div>
+  </div>
+
+  <!-- width dan height -->
+  <div class="container mt-10">
+   <p class="font-semibold text-lg">width dan height</p>
+   <p class="text-lg mt-2">width adalah lebar dan height adalah tinggi</p>
+   <p class="-mb-3 mt-3">contoh: w-24 h-24</p>
+   <div
+    class="container border border-mist-600 shadow-lg grid grid-cols-3 grid-rows-3 mt-5"
+   >
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+    <div
+     class="m-5 w-24 h-24 border shadow-md shadow-mist-500 rounded-md mx-auto"
+    ></div>
+   </div>
+  </div>
+
+  <div class="container mt-10">
+   <p class="text-lg font-semibold">max-w-* dan min-h-*</p>
+   <p class="text-lg mt-2">pembatas lebar dan tinggi</p>
+   <p class="-mb-2 mt-2 font-thin">contoh: max-w-* dan min-h-*</p>
+  </div>
+  <div class="container border mt-5 p-5 shadow-lg">
+   <p class="text-center font-thin">max-w-50 ></p>
+   <div class="max-w-50 min-h-50 border mx-auto -mt-1">
+    <p class="rotate-90 flex absolute origin-left left-183 font-thin">
+     min-h-50 >
+    </p>
+   </div>
+  </div>
+
+  <div class="container mt-10">
+   <p class="font-semibold text-lg">border, rounded-*, ring-* dan shadow-*</p>
+   <p class="text-lg mt-3 font-thin">
+    contoh border, rounded-lg, ring-1 dan shadow-lg
+   </p>
+  </div>
+  <div
+   class="container grid grid-cols-2 grid-rows-2 border p-5 gap-5 shadow-lg"
+  >
+   <div class="w-30 h-30 border p-3 mx-auto">
+    <p>ini contoh border</p>
+   </div>
+   <div class="w-30 h-30 border rounded-lg p-1 mx-auto">
+    <p class="-mt-1">ujung tumpul dari border ialah yang di sebbut rounded</p>
+   </div>
+   <div class="w-30 h-30 ring-1 ring-slate-800 mx-auto p-1">
+    <p>ini contoh ring, sekilas mirip border</p>
+   </div>
+   <div class="w-30 h-30 shadow-lg shadow-mist-600 mx-auto p-1">
+    ini adalah contoh shadow
+   </div>
+  </div>
+
+  <div class="absolute right-10 mt-20 text-xl">.1</div>
+  <hr class="mt-32" />
+
+  <p class="text-center text-2xl font-semibold mt-10">Layout</p>
+
+  <div class="container mt-10 flex items-start justify-between gap-6">
+	<div class="space-y-4">
+	<p class="font-semibold text-xl underline underline-offset-2 tracking-wide">Flexbox</p>
+   <p class="font-semibold text-lg">
+    <sup>*</sup>flex-basis, flex-direction, flex-wrap, flex
+   </p>
+	<p class="mt-5 font-semibold text-xl underline underline-offset-2 tracking-wide">Grid</p>
+	<p class="font-semibold text-lg">
+		<sup>*</sup>grid, grid-cols-*, grid-rows-*, cols-span-*, place-*
+	</p>
+	<p class="mt-5 text-xl font-semibold underline underline-offfset-2 tracking-wide">Positioning</p>
+	<p class="font-semibold text-lg">
+		<sup>*</sup>relative, absolute, fixed, sticky, inset-*, z-*
+	</p>
+	<p class="mt-5 text-xl font-semibold underline underline-offset-2 traacking-wide">Display dan Visibility</p>
+	<p class="font-semibold text-lg">
+		<sup>*</sup>hidden, block, inline-flex
+	</p>
+	<p class="mt-5 font-semibold text-xl underline underline-offset-2 tracking-wide">Overflow dan ratio</p>
+	</div>
+	<div class="max-w-3xl">
+		Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, quas odit. Eaque, repellat omnis natus odit quo est. Ipsum beatae ad maxime commodi quasi odio! Ratione doloremque similique fuga natus atque, repellendus eligendi distinctio magni blanditiis voluptatum iusto unde in sapiente! Nulla dignissimos esse quasi! Voluptas molestias debitis eligendi eos suscipit quos quia illum placeat nihil asperiores tempore maxime iste id odio laudantium, possimus consequatur fuga praesentium soluta! Perferendis vero vitae deserunt culpa sit, repellendus perspiciatis, illo dolore itaque nihil hic sint, accusamus in. Dolore numquam molestias earum sint a, id natus, necessitatibus pariatur porro dolorem perspiciatis nisi laudantium enim.
+	</div>
+  </div>
+
+  <div class="mb-96"></div>
+ </body>
+</html>
