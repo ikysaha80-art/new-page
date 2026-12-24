@@ -259,11 +259,20 @@
   .h-45 {
     height: calc(var(--spacing) * 45);
   }
+  .min-h-25 {
+    min-height: calc(var(--spacing) * 25);
+  }
+  .min-h-45 {
+    min-height: calc(var(--spacing) * 45);
+  }
   .w-25 {
     width: calc(var(--spacing) * 25);
   }
   .w-110 {
     width: calc(var(--spacing) * 110);
+  }
+  .w-full {
+    width: 100%;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -279,6 +288,9 @@
   }
   .gap-5 {
     gap: calc(var(--spacing) * 5);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
   }
   .gap-10 {
     gap: calc(var(--spacing) * 10);
