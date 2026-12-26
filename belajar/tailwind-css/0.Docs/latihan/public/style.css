@@ -8,13 +8,10 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-amber-500: oklch(76.9% 0.188 70.08);
     --color-amber-600: oklch(66.6% 0.179 58.318);
     --color-yellow-100: oklch(97.3% 0.071 103.193);
-    --color-yellow-300: oklch(90.5% 0.182 98.111);
     --color-yellow-500: oklch(79.5% 0.184 86.047);
     --color-teal-400: oklch(77.7% 0.152 181.912);
-    --color-sky-400: oklch(74.6% 0.16 232.661);
     --color-purple-100: oklch(94.6% 0.033 307.174);
     --color-purple-700: oklch(49.6% 0.265 301.924);
     --color-slate-200: oklch(92.9% 0.013 255.508);
@@ -278,14 +275,29 @@
     border-style: var(--tw-border-style);
     border-width: 2px;
   }
-  .border-\[\#8A4524\] {
-    border-color: #8A4524;
+  .border-\[\#4F6B32\] {
+    border-color: #4F6B32;
   }
   .border-\[\#96773D\] {
     border-color: #96773D;
   }
   .border-\[\#A39B90\] {
     border-color: #A39B90;
+  }
+  .border-\[\#A8432A\] {
+    border-color: #A8432A;
+  }
+  .border-\[\#B8A68A\] {
+    border-color: #B8A68A;
+  }
+  .border-\[\#E8ECF0\] {
+    border-color: #E8ECF0;
+  }
+  .border-\[\#F4C95D\] {
+    border-color: #F4C95D;
+  }
+  .border-\[\#\] {
+    border-color: #;
   }
   .border-mist-400 {
     border-color: var(--color-mist-400);
@@ -296,6 +308,12 @@
   .border-yellow-500 {
     border-color: var(--color-yellow-500);
   }
+  .bg-\[\#2E2A25\] {
+    background-color: #2E2A25;
+  }
+  .bg-\[\#3A1710\] {
+    background-color: #3A1710;
+  }
   .bg-\[\#4A3728\] {
     background-color: #4A3728;
   }
@@ -305,8 +323,23 @@
   .bg-\[\#8A4524\] {
     background-color: #8A4524;
   }
+  .bg-\[\#9\] {
+    background-color: #9;
+  }
   .bg-\[\#96773D\] {
     background-color: #96773D;
+  }
+  .bg-\[\#B14604\] {
+    background-color: #B14604;
+  }
+  .bg-\[\#C97B12\] {
+    background-color: #C97B12;
+  }
+  .bg-\[\#D4A32A\] {
+    background-color: #D4A32A;
+  }
+  .bg-\[\#\] {
+    background-color: #;
   }
   .bg-zinc-700 {
     background-color: var(--color-zinc-700);
@@ -368,8 +401,14 @@
       --tw-shadow-color: color-mix(in oklab, var(--color-mist-600) var(--tw-shadow-alpha), transparent);
     }
   }
+  .ring-\[\#F9DD06\] {
+    --tw-ring-color: #F9DD06;
+  }
   .ring-slate-200 {
     --tw-ring-color: var(--color-slate-200);
+  }
+  .ring-white {
+    --tw-ring-color: var(--color-white);
   }
   .outline {
     outline-style: var(--tw-outline-style);
@@ -399,8 +438,29 @@
     :is(:where(.group):hover .group-hover\:ring-\[\#0ee3ce\]) {
       --tw-ring-color: #0ee3ce;
     }
+    :is(:where(.group):hover .group-hover\:ring-\[\#1C1A17\]) {
+      --tw-ring-color: #1C1A17;
+    }
+    :is(:where(.group):hover .group-hover\:ring-\[\#7A7468\]) {
+      --tw-ring-color: #7A7468;
+    }
+    :is(:where(.group):hover .group-hover\:ring-\[\#A39B90\]) {
+      --tw-ring-color: #A39B90;
+    }
+    :is(:where(.group):hover .group-hover\:ring-\[\#C9542C\]) {
+      --tw-ring-color: #C9542C;
+    }
     :is(:where(.group):hover .group-hover\:ring-\[\#D4A256\]) {
       --tw-ring-color: #D4A256;
+    }
+    :is(:where(.group):hover .group-hover\:ring-\[\#F9DD06\]) {
+      --tw-ring-color: #F9DD06;
+    }
+    :is(:where(.group):hover .group-hover\:ring-\[\#F9E7A6\]) {
+      --tw-ring-color: #F9E7A6;
+    }
+    :is(:where(.group):hover .group-hover\:ring-\[C9542C\]) {
+      --tw-ring-color: C9542C;
     }
     :is(:where(.group):hover .group-hover\:ring-teal-400) {
       --tw-ring-color: var(--color-teal-400);
@@ -422,8 +482,29 @@
     .hover\:bg-\[\#6B5D52\]:hover {
       background-color: #6B5D52;
     }
+    .hover\:bg-\[\#6E1F16\]:hover {
+      background-color: #6E1F16;
+    }
+    .hover\:bg-\[\#55503F\]:hover {
+      background-color: #55503F;
+    }
+    .hover\:bg-\[\#B9924C\]:hover {
+      background-color: #B9924C;
+    }
     .hover\:bg-\[\#C0702F\]:hover {
       background-color: #C0702F;
+    }
+    .hover\:bg-\[\#E3C9A0\]:hover {
+      background-color: #E3C9A0;
+    }
+    .hover\:bg-\[\#E8A317\]:hover {
+      background-color: #E8A317;
+    }
+    .hover\:bg-\[\#\]:hover {
+      background-color: #;
+    }
+    .hover\:bg-\[\#bca57e\]:hover {
+      background-color: #bca57e;
     }
     .hover\:bg-amber-600:hover {
       background-color: var(--color-amber-600);
@@ -447,8 +528,32 @@
         --tw-shadow-color: color-mix(in oklab, #5F8296 var(--tw-shadow-alpha), transparent);
       }
     }
+    .hover\:ring-\[\#1A9E9A\]:hover {
+      --tw-ring-color: #1A9E9A;
+    }
+    .hover\:ring-\[\#6B8A46\]:hover {
+      --tw-ring-color: #6B8A46;
+    }
+    .hover\:ring-\[\#8C7355\]:hover {
+      --tw-ring-color: #8C7355;
+    }
+    .hover\:ring-\[\#E8B99A\]:hover {
+      --tw-ring-color: #E8B99A;
+    }
     .hover\:ring-\[\#E8CD8E\]:hover {
       --tw-ring-color: #E8CD8E;
+    }
+    .hover\:ring-\[\#\]:hover {
+      --tw-ring-color: #;
+    }
+    .hover\:ring-\[1A9E9A\]:hover {
+      --tw-ring-color: 1A9E9A;
+    }
+    .hover\:ring-\[8C7355\]:hover {
+      --tw-ring-color: 8C7355;
+    }
+    .hover\:ring-\[95520F\]:hover {
+      --tw-ring-color: 95520F;
     }
     .hover\:ring-purple-100:hover {
       --tw-ring-color: var(--color-purple-100);
